@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="64">
+	<author>KR-Softwares</author>	
+    <version>1.1.0.0</version>    
+	<title>
+        <en>Field Lease</en>
+        <de>Felder Pachten</de>
+    </title>       
+	<description>
+        <en><![CDATA[You have no money to buy fields? 
+
+No problem! Then simply lease some. At the beginning of the lease you have to pay 2% of the purchase price for administration etc.. After that you have
+daily lease fees.
+
+You can lease plots in the game menu. Note that a plot can have several fields and the field number does not have to be the plot number!
+
+Changelog: 
+v1.1.0.0:
+- Fixed bug with wide aspect ratio screens
+v1.0.0.0:
+- Release]]></en>		
+		<de><![CDATA[Du hast kein Geld um Felder zu kaufen? 
+
+Kein Problem! Dann pachte doch einfach welche. Bei Pachtbeginn musst du 2% des Kaufpreises für Verwaltung etc. bezahlen. Anschließend hast du
+tägliche Pachtgebühren.
+
+Du kannst Grundstücke im Spielmenü pachten. Beachte, dass ein Grundstück auch mehrere Felder besitzen kann und die Feldnummer nicht die Grundstücksnummer sein muss!
+
+Changelog: 
+v1.1.0.0:
+- Bug bei großen Bildschirm behoben
+v1.0.0.0:
+- Release]]></de>	
+		<es><![CDATA[¿No tienes dinero para comprar campos? 
+
+No hay problema. Entonces, simplemente alquila algunos. Al principio del contrato de alquiler tienes que pagar el 2% del precio de compra para la administración, etc. Después de eso tienes
+tarifas diarias de alquiler.
+
+Puedes alquilar parcelas en el menú del juego. Tenga en cuenta que una parcela puede tener varios campos y que el número de campo no tiene por qué ser el de la parcela.
+
+Registro de cambios: 
+v1.1.0.0:
+- Se ha corregido un error con la pantalla grande
+v1.0.0.0:
+- Liberación]]></es>	
+		<fr><![CDATA[Tu n'as pas d'argent pour acheter des champs ? 
+
+Pas de problème ! Alors pourquoi ne pas en louer ? Au début du bail, tu dois payer 2% du prix d'achat pour l'administration, etc. Ensuite, tu as des
+frais de location quotidiens.
+
+Tu peux louer des terrains dans le menu du jeu. Note qu'un terrain peut avoir plusieurs cases et que le numéro de la case ne doit pas nécessairement être le numéro du terrain !
+
+Journal des changements : 
+v1.1.0.0 :
+- Correction d'un bug sur grand écran
+v1.0.0.0 :
+- Sortie]]></fr>	
+		<it><![CDATA[Non avete soldi per comprare i campi? 
+
+Nessun problema! Allora affittatene semplicemente un po'. All'inizio del contratto di locazione si deve pagare il 2% del prezzo di acquisto per l'amministrazione ecc. Dopo di che avete
+tasse d'affitto giornaliere.
+
+Puoi affittare le trame nel menu del gioco. Si noti che una trama può avere diversi campi e il numero del campo non deve necessariamente essere il numero della trama!
+
+Changelog: 
+v1.1.0.0:
+- Bug fisso con schermo grande
+v1.0.0.0:
+- Rilascio]]></it>
+    </description>    
+	<iconFilename>FieldLease.dds</iconFilename>
+    <multiplayer supported="true"/>	
+	<extraSourceFiles>	
+		<sourceFile filename="FieldLease.lua" /> 
+	</extraSourceFiles>
+</modDesc>
